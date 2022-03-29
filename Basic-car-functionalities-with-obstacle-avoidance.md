@@ -1,9 +1,9 @@
 ##  Description
-###  CarEship has a team of staff whose job is to control and monitor the car to make sure that our customer’s orders arrive at the destination in perfect condition. These features below ensure that our monitoring staff will be able to remotely control the car with ease.
+CarEship has a team of staff whose job is to control and monitor the car to make sure that our customer’s orders arrive at the destination in perfect condition. These features below ensure that our monitoring staff will be able to remotely control the car with ease.
 ## Functional requirements 
-### The car shall be able to move in different directions, such as left, right, forward, backwards.
+The car shall be able to move in different directions, such as left, right, forward, backwards.
 The car shall be able to change speed i.e, reduce or increase the speed.
 The car shall  be able to avoid obstacles.
 ## Non Functional requirements  
-### The car has good reliability in detecting nearby objects and thus should detect and avoid an obstacle at most 1 second before the collision occurs.
+The car has good reliability in detecting nearby objects and thus should detect and avoid an obstacle at most 1 second before the collision occurs.
 The sensors used in the car/emulator give a 100% accurate representation of the environment.
