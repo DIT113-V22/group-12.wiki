@@ -7,7 +7,7 @@ Using an android app, CarEship will be remotely controlled by a remote driver at
 To read more details about our project, please visit our [README](https://github.com/DIT113-V22/group-12/blob/master/README.md) file
 
 # Milestones
-### [Basic car functionalities with obstacle avoidance](https://github.com/DIT113-V22/group-12/wiki/Milestone1)
+### [Basic car functionalities with obstacle avoidance](https://github.com/DIT113-V22/group-12/wiki/Milestone-1)
 ### [Android App (Staff interface design)](https://github.com/DIT113-V22/group-12/wiki/Milestone2)
 ### [Android App (customer interface design)](https://github.com/DIT113-V22/group-12/wiki/Milestone-3)
 ### [Database setup(NoSQL)](https://github.com/DIT113-V22/group-12/wiki/Milestone-4)
