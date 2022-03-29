@@ -13,4 +13,4 @@ To read more details about our project, please visit our [README](https://github
 ### [Database setup(NoSQL)](https://github.com/DIT113-V22/group-12/wiki/Milestone-4)
 ### [Linking of Database and Android App](https://github.com/DIT113-V22/group-12/wiki/Milestone-5)
 ### [Linking of emulator and Android App](https://github.com/DIT113-V22/group-12/wiki/Milestone-6)
-## [Documentation](https://github.com/DIT113-V22/group-12/wiki/Milestone-7)
+### [Documentation](https://github.com/DIT113-V22/group-12/wiki/Milestone-7)
