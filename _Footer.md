@@ -5,3 +5,5 @@
 [Basic car functionalities with obstacle avoidance](https://github.com/DIT113-V22/group-12/wiki/Milestone1)
 ### Milestone 2
 [Android App (Staff interface design)](https://github.com/DIT113-V22/group-12/wiki/Milestone2)
+### Milestone 3
+[Android App (customer interface design)](https://github.com/DIT113-V22/group-12/wiki/Milestone-3)
