@@ -1,4 +1,3 @@
-# Database setup(NoSQL)
 ## Description
 Our app is going to have a database that will store information about the order of a customer, their tracking number, and their personal information. 
 ## Functional requirements
