@@ -1,4 +1,3 @@
-# Android App (Staff interface design)
 ## Description
 An employee of the carEship app is going to have their own user interface features, like connection to the vehicle, remote control, access to camera of the vehicle, and the ability to determine whether the product is delivered or not. 
 ## Functional requirements
