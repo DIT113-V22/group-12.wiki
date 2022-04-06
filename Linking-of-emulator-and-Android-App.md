@@ -1,6 +1,5 @@
-# Linking of emulator and Android App
 ## Description
-The linking is about connecting the emulator and application. If they are connected, they can communicate and send information.We plan on making this connection by using the MQTT broker.
+The linking is about connecting the emulator and application. If they are connected, they can communicate and send information. We plan on making this connection by using the MQTT broker.
 
 ## Functional requirements
 1. The Android application must be able to connect to the MQTT broker.
