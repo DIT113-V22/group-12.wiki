@@ -1,4 +1,3 @@
-# Android App (customer interface design)
 ## Description
 A customer can log in to the app to follow tracking details of their order.
 ## Functional requirements
