@@ -1,4 +1,3 @@
-# Linking of Database and Android App
 ## Description
  This is connecting the designed database to the android app where we can keep the customer information and records in the database. The database will enable secure storage of the data and information that will be exchanged during the various orders and delivery of the pharmaceutical products.
 
