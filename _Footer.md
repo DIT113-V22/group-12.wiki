@@ -8,10 +8,10 @@ To read more details about our project, please visit our [README](https://github
 
 # Milestones
 ### [UI Prototype design and basic functions](https://github.com/DIT113-V22/group-12/wiki/CarEship-UI-Prototype-design-and-basic-functions)
-### [Basic car functionalities with obstacle avoidance](https://github.com/DIT113-V22/group-12/wiki/Milestone-1)
-### [Android App (Staff interface design)](https://github.com/DIT113-V22/group-12/wiki/Milestone-2)
-### [Android App (customer interface design)](https://github.com/DIT113-V22/group-12/wiki/Milestone-3)
-### [Database setup(NoSQL)](https://github.com/DIT113-V22/group-12/wiki/Milestone-4)
-### [Linking of Database and Android App](https://github.com/DIT113-V22/group-12/wiki/Milestone-5)
-### [Linking of emulator and Android App](https://github.com/DIT113-V22/group-12/wiki/Milestone-6)
-### [Documentation](https://github.com/DIT113-V22/group-12/wiki/Milestone-7)
+### [Basic car functionalities with obstacle avoidance](https://github.com/DIT113-V22/group-12/wiki/Basic-car-functionalities-with-obstacle-avoidance)
+### [Android App (Staff interface design)](https://github.com/DIT113-V22/group-12/wiki/Android-App-(Staff-interface-design))
+### [Android App (customer interface design)](https://github.com/DIT113-V22/group-12/wiki/Android-App-(customer-interface-design))
+### [Database setup(NoSQL)](https://github.com/DIT113-V22/group-12/wiki/Database-setup(NoSQL))
+### [Linking of Database and Android App](https://github.com/DIT113-V22/group-12/wiki/Linking-of-Database-and-Android-App)
+### [Linking of emulator and Android App](https://github.com/DIT113-V22/group-12/wiki/Linking-of-emulator-and-Android-App)
+### [Documentation](https://github.com/DIT113-V22/group-12/wiki/Documentation)
