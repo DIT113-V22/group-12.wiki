@@ -13,3 +13,9 @@ The CarEship app UI prototype is a design of both the customer and staff interfa
 2. The UI should be user friendly
 3. The UI should be consistent and use the same color palette and pattern.
 
+
+###### UX/RE Prototype design
+The initial design using Figma [ Check out the design samples](https://www.figma.com/file/M80GlsWFsk6CHg3cRpuAg1/Untitled?node-id=2%3A2).
+
+###### UX/RE Site maps for the design [Check out the screens' site map](https://app.diagrams.net/#G1Ckk6Qaevi-_q1BSJIZDRg3i8ScgXSC6H).
+
