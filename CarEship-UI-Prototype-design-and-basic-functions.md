@@ -3,9 +3,8 @@ The CarEship app UI prototype is a design of both the customer and staff interfa
 
 
 ## Functional requirements:
-1.The design shall enable the user to do different tasks that are part of the application main features.
+1.The design shall enable the user to do different tasks that are part of the application main features.                                                                  
 2. The UI shall have icons that guide the user when doing their tasks
-
 
 ## Non- Functional requirements:
 
