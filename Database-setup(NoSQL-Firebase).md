@@ -8,4 +8,4 @@ Our app is going to have a database that will store information about the order 
 1. The NoSQL files containing user data, and mission data shall be stored separately.
 2. Users shall be able to choose a username and password based on certain criteria.
 3. The mission data file shall be easily updated by both customer and carrier.
-4. The NoSQL file shall be stored in a JSON format stored locally
+4. The database shall be stored in the cloud using firebase cloud system.
