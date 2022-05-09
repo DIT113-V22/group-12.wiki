@@ -15,3 +15,4 @@ To read more details about our project, please visit our [README](https://github
 ### [Linking of Database and Android App](https://github.com/DIT113-V22/group-12/wiki/Linking-of-Database-and-Android-App)
 ### [Linking of emulator and Android App](https://github.com/DIT113-V22/group-12/wiki/Linking-of-emulator-and-Android-App)
 ### [Documentation](https://github.com/DIT113-V22/group-12/wiki/Documentation)
+### [Continuous Integration](https://github.com/DIT113-V22/group-12/wiki/Continuous-integration)
