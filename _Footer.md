@@ -8,7 +8,7 @@ To read more details about our project, please visit our [README](https://github
 
 # Milestones
 ### [UI Prototype design and basic functions](https://github.com/DIT113-V22/group-12/wiki/CarEship-UI-Prototype-design-and-basic-functions)
-### [Basic car functionalities with obstacle avoidance](https://github.com/DIT113-V22/group-12/wiki/Basic-car-functionalities-with-obstacle-avoidance)
+### [Smartcar functionalities including obstacle avoidance](https://github.com/DIT113-V22/group-12/wiki/Smartcar-functionalities-including-obstacle-avoidance)
 ### [Android App (Staff interface design)](https://github.com/DIT113-V22/group-12/wiki/Android-App-(Staff-interface-design))
 ### [Android App (customer interface design)](https://github.com/DIT113-V22/group-12/wiki/Android-App-(customer-interface-design))
 ### [Database setup(NoSQL)](https://github.com/DIT113-V22/group-12/wiki/Database-setup(NoSQL))
