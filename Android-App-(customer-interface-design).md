@@ -1,5 +1,5 @@
 ## Description
-A customer can log in to the app to follow tracking details of their order. The customer can also order items from the app. 
+This is the customer interface side of the app, where the customer can look for items that they intend to buy, order them, specify their details, and see the status of the order.  
 ## Functional requirements
 1. The user shall be able to register a new account.
 2. The user shall be able to login and logout on their registered account. 
