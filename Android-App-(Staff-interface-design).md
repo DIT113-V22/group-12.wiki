@@ -6,6 +6,8 @@ An employee of the carEship app is going to have their own user interface featur
 3. The staff member must be able to login into their account.   
 4. The staff member must be able to log out of the app. 
 5. The staff member must be able to see the location of the customer. 
+6. The staff member's GUI must have a joystick screen. 
 
 ## Non-Functional requirements
 1. The determination of the delivery of a product should be intuitive in at least 70% of cases.
+2. The joystick should respond to the clicks within one second. 
