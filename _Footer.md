@@ -1,10 +1,14 @@
-# Introduction
+# Introduction 
 ![carEship-whitebackground](https://user-images.githubusercontent.com/75786866/160633278-83dbc690-ca6d-44b1-8de8-aa262ea31402.png)
 
 CarEship is a remotely controlled smart car that is able to deliver wanted items from the pharmacy to the customers, as a way of avoiding the spread of some airborne or contagious diseases, the creators of CarEship aim to eliminate and avoid the human contact during the delivery or also at the pharmacy. 
 Using an android app, CarEship will be remotely controlled by a remote driver at the comfort of their home or from the pharmacy where the products are picked to the delivery destination.
 
 To read more details about our project, please visit our [README](https://github.com/DIT113-V22/group-12/blob/master/README.md) file
+
+
+
+</div></b>
 
 # Milestones
 ### [UI Prototype design and basic functions](https://github.com/DIT113-V22/group-12/wiki/CarEship-UI-Prototype-design-and-basic-functions)
@@ -18,3 +22,6 @@ To read more details about our project, please visit our [README](https://github
 ### [Improvements and workflow enhancement](https://github.com/DIT113-V22/group-12/wiki/Improvements-and-workflow-enhancement)
 ### [SMCE emulator environment modding (modification).](https://github.com/DIT113-V22/group-12/wiki/SMCE-emulator-environment-modding-(modification).)
 ### [CarEShip App Unit testing](https://github.com/DIT113-V22/group-12/wiki/CarEShip-App-Unit-testing)
+
+# App icon
+![App-icon](https://user-images.githubusercontent.com/75786866/169599620-d4838421-fc1c-418e-b621-71ce121777e4.png)
