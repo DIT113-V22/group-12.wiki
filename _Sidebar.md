@@ -1,5 +1,5 @@
 **Overview**
-
+[Get started](https://github.com/DIT113-V22/group-12/wiki/Get-started)
  [User manual](https://github.com/DIT113-V22/group-12/wiki/User-manual)
 
 **Milestones**
