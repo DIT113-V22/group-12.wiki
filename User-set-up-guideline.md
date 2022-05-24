@@ -6,12 +6,13 @@ So to get started you need to :
 ### Download
 - [Android studio](https://developer.android.com/studio?gclid=EAIaIQobChMI0eewkYHs8AIVgd-yCh2wugJREAAYASAAEgKKkvD_BwE&gclsrc=aw.ds)
 - [SMCE](https://github.com/ItJustWorksTM/smce-gd/releases)
+- 
 ### Install
 To install, you need to follow these guidelines based on your operating system:
 - [Install Android studio](https://developer.android.com/studio/install) 
 - [Install SMCE](https://github.com/ItJustWorksTM/smce-gd)
 ### Install dependencies
-To download the project, you need to follow this [guideline](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) Or follow these steps:
+To download the project, you need to follow this [guideline](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) **or** follow these steps:
 ### Step 1 
 Go to our [group 12 ](https://github.com/DIT113-V22/group-12) repository 
 
@@ -35,4 +36,21 @@ press clone and add URL copied previously
 
 Make sure you have SDK 11 installed. If not please follow this [SDK 11 installation guide](https://developer.android.com/about/versions/11/setup-sdk)
 
-After completing all previous steps, open android studio and press on "Open project", find the file location(If cloned -> GitHub file) and navigated to group12/carEshipApp then "Open" 
+After completing all previous steps, open android studio and press on "Open project", find the file location(If cloned -> GitHub file) and navigated to group12/carEshipApp then "Open" then press on "Sync Project with Gradle Files"
+
+![Sync Gradle files](https://cdn.discordapp.com/attachments/961204775934890006/978754743608418324/Screenshot_2022-05-24_at_22.21.24.png)
+
+### Add virtual device
+- Click on **Tools > Device Manager** from android studio main menu bar **or**  click on the device icon on android studio 
+
+![Create device](https://cdn.discordapp.com/attachments/961204775934890006/978761825845923890/Screenshot_2022-05-24_at_22.48.50.png)
+
+- Click on **create device**
+
+![choose device ](https://cdn.discordapp.com/attachments/961204775934890006/978761825514565692/Screenshot_2022-05-24_at_22.49.11.png) 
+
+- Select Phone.   
+ **Note:** The operating device used through out the development of the app is Pixel_3a_API_32 
+- Next, select a system image
+- click **Finish**
+- Lastly, Run the app using the created emulator
