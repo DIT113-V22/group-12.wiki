@@ -25,8 +25,10 @@ Go to our [group 12 ](https://github.com/DIT113-V22/group-12) repository
 
 Then, go to 
 
-![git clone](https://cdn.discordapp.com/attachments/961204775934890006/978737657263833098/Screenshot_2022-05-24_at_21.12.51.png)
+![git clone](https://cdn.discordapp.com/attachments/961204775934890006/978747853725917184/Screenshot_2022-05-24_at_21.53.18.png)
 
 press clone and add URL copied previously 
 
 ![Url](https://cdn.discordapp.com/attachments/961204775934890006/978737656781492314/Screenshot_2022-05-24_at_21.13.12.png)
+
+### Get started in Android studio
