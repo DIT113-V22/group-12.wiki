@@ -11,7 +11,7 @@ To install, you need to follow these guidelines based on your operating system:
 - [Install Android studio](https://developer.android.com/studio/install) 
 - [Install SMCE](https://github.com/ItJustWorksTM/smce-gd)
 ### Install dependencies
-To download the project, you need to follow this guideline [Cloning a repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) Or follow these steps:
+To download the project, you need to follow this[guideline](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) Or follow these steps:
 ### Step 1 
 Go to our [group 12 ](https://github.com/DIT113-V22/group-12) repository 
 
