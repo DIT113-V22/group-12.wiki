@@ -1,8 +1,9 @@
 **Overview**
 * [Home](https://github.com/DIT113-V22/group-12/wiki)
-* [Get started](https://github.com/DIT113-V22/group-12/wiki/Get-started)
+* [Developer set up guideline](https://github.com/DIT113-V22/group-12/wiki/Developer-installation-guideline)
+* [User set up guideline](https://github.com/DIT113-V22/group-12/wiki/Get-started)
 * [User manual](https://github.com/DIT113-V22/group-12/wiki/User-manual)
-
+ 
 **Milestones**
 
 * [UI Prototype design and basic functions](https://github.com/DIT113-V22/group-12/wiki/CarEship-UI-Prototype-design-and-basic-functions)
