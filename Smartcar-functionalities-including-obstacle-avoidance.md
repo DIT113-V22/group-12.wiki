@@ -1,5 +1,5 @@
 ##  Description
-CarEship has a team of staff whose job is to control and monitor the car to make sure that our customer’s orders arrive at the destination in perfect condition. These features below ensure that our monitoring staff will be able to remotely control the car with ease.
+CarEship has a team of staff members whose job is to control and monitor the car. The car is able to be controlled remotely, and is able to avoid obstacles in order to ensure that items are safely delivered.
 ## Functional requirements 
 1. The car shall be able to move in different directions, such as left, right, forward, backwards.
 2. The car shall be able to change speed i.e, reduce or increase the speed.
