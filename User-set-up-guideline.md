@@ -23,7 +23,7 @@ Go to our [group 12 ](https://github.com/DIT113-V22/group-12) repository
 
 ![Clone repository](https://cdn.discordapp.com/attachments/961204775934890006/978734153497456770/Screenshot_2022-05-24_at_20.58.59.png)
 
-Then, go to 
+Then, go to "Get from VCS" in android welcome screen 
 
 ![git clone](https://cdn.discordapp.com/attachments/961204775934890006/978747853725917184/Screenshot_2022-05-24_at_21.53.18.png)
 
