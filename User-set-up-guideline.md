@@ -32,3 +32,7 @@ press clone and add URL copied previously
 ![Url](https://cdn.discordapp.com/attachments/961204775934890006/978737656781492314/Screenshot_2022-05-24_at_21.13.12.png)
 
 ### Get started in Android studio
+
+Make sure you have SDK 11 installed. If not please follow this [SDK 11 installation guide](https://developer.android.com/about/versions/11/setup-sdk)
+
+After completing all previous steps, open android studio and press on "Open project", find the file location(If cloned -> GitHub file) and navigated to group12/carEshipApp then "Open" 
