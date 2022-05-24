@@ -22,3 +22,11 @@ Go to our [group 12 ](https://github.com/DIT113-V22/group-12) repository
 **Choice 2**: Clone the repository 
 
 ![Clone repository](https://cdn.discordapp.com/attachments/961204775934890006/978734153497456770/Screenshot_2022-05-24_at_20.58.59.png)
+
+Then, go to 
+
+![git clone](https://cdn.discordapp.com/attachments/961204775934890006/978737657263833098/Screenshot_2022-05-24_at_21.12.51.png)
+
+press clone and add URL copied previously 
+
+![Url](https://cdn.discordapp.com/attachments/961204775934890006/978737656781492314/Screenshot_2022-05-24_at_21.13.12.png)
