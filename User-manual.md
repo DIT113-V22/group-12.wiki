@@ -9,8 +9,30 @@
 2. Create account:
 If you don’t have an account in the careship application, you can create one by clicking the Create Account button in customer login page.You will be directed to Create Account page and you can fill in the information. You should click register button in order to be registered in the system.After being registered to the system the message "Account has been created successfully".
 
+Notes:
+If one of the fields has been missed, a notifying label will be shown on the screen and asking you to enter non-empty values.
+Your password has to be at least 8 characters.
+You should follow the correct format of email (e.g :[careship1@gmail.com](mailto:careship1@gmail.com))
+
 <img src="https://user-images.githubusercontent.com/101867745/170031894-fe2a1db6-6066-4b50-a48a-79f5e0daa58e.png" width=200px height=400px>
 <img src="https://cdn.discordapp.com/attachments/908287906479755265/978632586572234832/Screenshot_20220524_141605.png" width=200px height=400px>
+
+3. Forgot password:
+In case you forgot your password you can click on the “Forgot password” button on the customer login page, Then you will be directed to the page that you should provide your email.There would be a message "Email has been sent successfully! please check your email".Then a verification link would be sent to your email.After receiving the link you can use it to provide your new password.
+
+<img src="https://user-images.githubusercontent.com/101867745/170059242-4719f5fe-3b8d-46b3-b93e-70c33e760833.png" width=200px height=400px>
+<img src="https://cdn.discordapp.com/attachments/908287906479755265/978621462535606282/Screenshot_20220524_133003.png" width=200px height=400px>
+<img src="https://cdn.discordapp.com/attachments/908287906479755265/978621507209166898/Screenshot_2022-05-24_at_13.31.32.png" width=500px height=200px>
+<img src="https://cdn.discordapp.com/attachments/908287906479755265/978621486925496340/Screenshot_2022-05-24_at_13.31.57.png" width=300px height=200px>
+
+4. Products home screen:
+After logging in, you will be directed to the page where you can see the list of all available products categorized based on the symptoms, and you can click the specific symptom and buy the medicine you are looking for. For example, you will be directed to the page below after clicking heart disease.
+
+<img src="https://cdn.discordapp.com/attachments/908287906479755265/978620672584589342/Screenshot_20220524_132831.png" width=200px height=400px>
+
+
+
+
 
 
 
