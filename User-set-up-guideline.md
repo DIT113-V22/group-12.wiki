@@ -36,7 +36,9 @@ press clone and add URL copied previously
 
 Make sure you have SDK 11 installed. If not please follow this [SDK 11 installation guide](https://developer.android.com/about/versions/11/setup-sdk)
 
-After completing all previous steps, open android studio and press on "Open project", find the file location(If cloned -> GitHub file) and navigated to group12/carEshipApp then "Open" then press on "Sync Project with Gradle Files"
+After completing all previous steps, open android studio and press on "**Open project**", find the file location(If cloned -> GitHub file) and navigate to **group12/carEshipApp**, then click "**Open**".
+
+After opening the project successfully, go to "**File**" in menu bar and click on "**Sync Project with Gradle Files**"
 
 ![Sync Gradle files](https://cdn.discordapp.com/attachments/961204775934890006/978754743608418324/Screenshot_2022-05-24_at_22.21.24.png)
 
