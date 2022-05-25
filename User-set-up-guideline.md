@@ -57,3 +57,7 @@ After completing all previous steps, open android studio and press on "Open proj
 
 
 ## Get started with SMCE
+
+- Open the SMCE-Godot application and click on "**Start Fresh**" , then on "**+**"
+- Navigate to **smartcar.ino** file(**group12>arduino>smartcar>smartcar.ino**), "**Open**" and "**Select**"
+- Compile the sketch and you are good to **Start**!
