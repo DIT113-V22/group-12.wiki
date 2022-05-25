@@ -40,22 +40,32 @@ After clicking on the medicine you want to purchase, you will be directed to the
 
 <img src="https://cdn.discordapp.com/attachments/908287906479755265/978706155125755904/Screenshot_20220524_190844.png" width=200px height=400px>
 
-6. Card information :
-To finalize your payment, you have to enter your credit card information. Fill out the blank spaces for account number, expiration date, CVV, and cardholder. Then press the complete payment button to finish the purchase process.
 
-
-
-7. Delivery information: 
+6. Delivery information: 
 After buying the medicine, you will be directed to the page where you can enter the delivery information. Fill out the blank spaces regarding the postal address, postcode, and contact number. Then press the “Done” button. You will be directed to the confirmation page, which would say your payment was successful. You can see the estimated delivery time and order date on the page.
 
 <img src="https://cdn.discordapp.com/attachments/908287906479755265/978707473462616104/Screenshot_20220524_191358.png" width=200px height=400px>
 
+7. Card information :
+To finalize your payment, you have to enter your credit card information. Fill out the blank spaces for account number, expiration date, CVV, and cardholder. Then press the complete payment button to finish the purchase process.
+
+Note: If you don't fill in all the boxes, the message "please fill-in all boxes" will pop up.
+
+<img src="https://cdn.discordapp.com/attachments/908287906479755265/978978831417356318/Screenshot_20220524_190938.png" width=200px height=400px>
+<img src="https://cdn.discordapp.com/attachments/908287906479755265/978978831060848640/Screenshot_20220524_191007.png" width=200px height=400px>
 
 
-8. Order history
+
+8. Order confirmation :
+After filling out the information 
+
+
+
+8. Order history :
 You can see the new order that you made on the product's home screen. You can see a small bag icon at the top of the page. You can click on that, and you will see the information about your order.
 
 <img src="https://user-images.githubusercontent.com/101867745/170228226-669c16fe-fdca-455e-92f6-a0a12f841e88.png" width=200px height=400px>
+<img src="https://cdn.discordapp.com/attachments/908287906479755265/978980814912118816/Screenshot_20220525_131952.png" width=200px height=400px>
 
 
 
