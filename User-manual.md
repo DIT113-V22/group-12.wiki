@@ -100,25 +100,25 @@ You can see the new order that you made on the product's home screen. You can se
 
 ## 2. Staff-side   
 
-2.1 **Choose user type screen**: Staff member must click on the "Staff" button in order to enter the staff-side user interface. 
+2.1 **Choose user type**: Staff member must click on the "Staff" button in order to enter the staff-side user interface. 
 
 <img src="https://user-images.githubusercontent.com/77355470/170359303-20eaeaea-7146-4c4b-a6ce-74ee5e911feb.png" width=200px height=400px>
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------
 
-2.2 **Log in screen**: In order to log in, the staff member must enter credentials provided to them by their employer, such as email and password. After entering email and password, the staff member must click on the "Login" button to proceed onto the next screen. If the staff member forgot their password, they should follow the step 1.3 in the user manual. 
+2.2 **Log in**: In order to log in, the staff member must enter credentials provided to them by their employer, such as email and password. After entering email and password, the staff member must click on the "Login" button to proceed onto the next screen. If the staff member forgot their password, they should follow the step 1.3 in the user manual. 
 
 <img src="https://user-images.githubusercontent.com/77355470/170360723-51a1a59b-5e6e-447f-a470-ec3e0ee976cd.png" width=200px height=400px>
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------
 
-2.3 **Orders screen**: After the successful login, the staff member is redirected to the orders screen, where orders from customers are displayed. The staff member can select an order by clicking on a rectangular box with order information. 
+2.3 **View orders**: After the successful login, the staff member is redirected to the orders screen, where orders from customers are displayed. The staff member can select an order by clicking on a rectangular box with order information. 
  
 <img src="https://user-images.githubusercontent.com/77355470/170365389-85d97c19-cbde-4665-b849-a65cbc211365.png" width=200px height=400px>
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------
 
-2.4 **Car control screen**: After order selection, the app redirects the staff member to the car control screen. On this screen, the staff member is presented with: 
+2.4 **Car control**: After order selection, the app redirects the staff member to the car control screen. On this screen, the staff member is presented with: 
 * phone button in top-left corner.
 * customer order information in the top-center, which displays order id and address of the customer.
 * map button in top-right corner.
