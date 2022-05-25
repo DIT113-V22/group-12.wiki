@@ -54,11 +54,26 @@ Note: If you don't fill in all the boxes, the message "please fill-in all boxes"
 <img src="https://cdn.discordapp.com/attachments/908287906479755265/978978831417356318/Screenshot_20220524_190938.png" width=200px height=400px>
 <img src="https://cdn.discordapp.com/attachments/908287906479755265/978978831060848640/Screenshot_20220524_191007.png" width=200px height=400px>
 
+Note: The account number should consist at least 10 digits, otherwise it will give you the error regarding invalid account number.
+
+<img src="https://cdn.discordapp.com/attachments/908287906479755265/978978830461071380/Screenshot_20220524_191038.png" width=200px height=400px>
+
+Note: You should fill-in the card holder box with only alphabets, otherwise it will give you the error regarding Entering alphabetical characters only.
+
+<img src="https://cdn.discordapp.com/attachments/908287906479755265/978978830167453806/Screenshot_20220524_191056.png" width=200px height=400px>
+
+Note: The CCV should be 3 digits, otherwise it will give you the error regarding invalid CCV.
+
+<img src="https://cdn.discordapp.com/attachments/908287906479755265/978978830775623690/Screenshot_20220524_191025.png" width=200px height=400px>
+
+
+
 
 
 8. Order confirmation :
-After filling out the information about the credit card 
+After finalising the payment and entering the information regarding the delivery, you will be directed to the page where you can see the confirmation of your order.
 
+<img src="https://cdn.discordapp.com/attachments/908287906479755265/978980374627647498/Screenshot_20220525_131759.png" width=200px height=400px>
 
 
 8. Order history :
