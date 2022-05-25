@@ -61,3 +61,13 @@ After completing all previous steps, open android studio and press on "Open proj
 - Open the SMCE-Godot application and click on "**Start Fresh**" , then on "**+**"
 - Navigate to **smartcar.ino** file(**group12>arduino>smartcar>smartcar.ino**), "**Open**" and "**Select**"
 - Compile the sketch and you are good to **Start**!
+
+## Get started with Emulator environment modification
+ 
+- Open the folder careship-mod
+- Locate the file: theCarEship2022world.pck
+- Add theCarEship2022world.pck to the SMCE mods folder.
+- In windows the SMCE mods folder can be located in this path: %APPDATA%\Godot\app_userdata\SMCE
+- Restart the SMCE-Godot application.
+- Choose the world option "careship/Careship" in the SMCE emulator.
+
