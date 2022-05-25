@@ -7,7 +7,7 @@
 <img src="https://user-images.githubusercontent.com/101867745/170030552-3c1bb8d2-2e62-4b1e-a855-5e568df36c79.png" width=200px height=400px>
 
 2. Create account:
-If you don’t have an account in the careship application, you can create one by clicking the Create Account button in customer login page.You will be directed to Create Account page and you can fill in the information. You should click register button in order to be registered in the system.After being registered to the system the message "Account has been created successfully".
+If you don’t have an account in the careship application, you can create one by clicking the Create Account button in customer login page.You will be directed to Create Account page and you can fill in the information. You should click register button in order to be registered in the system.After being registered to the system the message "Account has been created successfully" will be displayed in the screen.
 
 Notes:
 If one of the fields has been missed, a notifying label will be shown on the screen and asking you to enter non-empty values.
@@ -26,9 +26,38 @@ In case you forgot your password you can click on the “Forgot password” butt
 <img src="https://cdn.discordapp.com/attachments/908287906479755265/978621486925496340/Screenshot_2022-05-24_at_13.31.57.png" width=300px height=200px>
 
 4. Products home screen:
-After logging in, you will be directed to the page where you can see the list of all available products categorized based on the symptoms, and you can click the specific symptom and buy the medicine you are looking for. For example, you will be directed to the page below after clicking heart disease.
+After logging in, you will be directed to the page where you can see the list of all available products categorized based on the symptoms, and you can click the specific symptom and buy the medicine you are looking for. For example, you will be directed to the page below after clicking anxiety.
 
 <img src="https://cdn.discordapp.com/attachments/908287906479755265/978620672584589342/Screenshot_20220524_132831.png" width=200px height=400px>
+<img src="https://cdn.discordapp.com/attachments/908287906479755265/978705944127098930/Screenshot_20220524_190708.png" width=200px height=400px>
+
+Note:You can search for the medicine by clicking on the space above the line at the top of the page and enter the first alphabets of the medicine you are looking for to optimise your search.
+
+<img src="https://cdn.discordapp.com/attachments/908287906479755265/978705943720230993/Screenshot_20220524_190724.png" width=200px height=400px>
+
+5. Buy a product:
+After clicking on the medicine you want to purchase, you will be directed to the page where you can see the description of the medicine, its rating number, and its price. There are two icons in the shape of positive and negative below the price, and they are for adding or removing the number of medicine you want. You can have as many as the specified products by clicking on these icons. Then you can finalize your purchase by clicking the "Add order" button.
+
+<img src="https://cdn.discordapp.com/attachments/908287906479755265/978706155125755904/Screenshot_20220524_190844.png" width=200px height=400px>
+
+6. Card information :
+To finalize your payment, you have to enter your credit card information. Fill out the blank spaces for account number, expiration date, CVV, and cardholder. Then press the complete payment button to finish the purchase process.
+
+
+
+7. Delivery information: 
+After buying the medicine, you will be directed to the page where you can enter the delivery information. Fill out the blank spaces regarding the postal address, postcode, and contact number. Then press the “Done” button. You will be directed to the confirmation page, which would say your payment was successful. You can see the estimated delivery time and order date on the page.
+
+<img src="https://cdn.discordapp.com/attachments/908287906479755265/978707473462616104/Screenshot_20220524_191358.png" width=200px height=400px>
+
+
+
+8. Order history
+You can see the new order that you made on the product's home screen. You can see a small bag icon at the top of the page. You can click on that, and you will see the information about your order.
+
+<img src="https://user-images.githubusercontent.com/101867745/170228226-669c16fe-fdca-455e-92f6-a0a12f841e88.png" width=200px height=400px>
+
+
 
 
 
