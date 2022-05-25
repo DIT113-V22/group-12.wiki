@@ -57,7 +57,7 @@ Note: If you don't fill in all the boxes, the message "please fill-in all boxes"
 
 
 8. Order confirmation :
-After filling out the information 
+After filling out the information about the credit card 
 
 
 
