@@ -10,4 +10,4 @@ CarEship has a team of staff members whose job is to control and monitor the car
 1. The car has good reliability in detecting nearby objects and thus should detect and avoid an obstacle at most 40 cm before it.
 2. The sensors used in the car/emulator give a 100% accurate representation of the environment.
 ## Example scenario
-A customer has ordered a medical item in the app, and it has to be delivered to them. The assigned staff member logs into the app, and goes to the orders screen. The member picks an order and starts the delivery. The staff has to have a control over the smartcar, so that they can deliver the goods to the specified address. The staff member feels tired, and therefore is going to turn on the autopilot feature, so that the car can avoid encountered obstacles, and the goods can be delivered safely. 
+The staff has to have a manual control over the smartcar, so that they can deliver the goods to the specified customer address. The staff member feels tired, and therefore is going to turn on the autopilot feature, so that the car can avoid encountered obstacles, and the goods can be delivered safely. 
