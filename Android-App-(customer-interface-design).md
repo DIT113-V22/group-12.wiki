@@ -12,7 +12,7 @@ This is the customer interface side of the app, where the customer can look for 
 
 ## Non-Functional requirements
 1. The customer should have at least 8 characters in their password. 
-2. The customer shall be able to easily navigate the app, according to at least 70% of users in user-testing.
+2. The customer should find it easy to use the app, according to at least 70 points score in SUS questionnaire results of user-testing.
 3. The application must be compatible with the operational system of the customer. 
 
 ## Example scenario 
