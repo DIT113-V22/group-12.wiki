@@ -18,3 +18,6 @@ The initial design using Figma [ Check out the design samples](https://www.figma
 
 ###### UX/RE Site maps for the design [Check out the screens' site map](https://app.diagrams.net/#G1Ckk6Qaevi-_q1BSJIZDRg3i8ScgXSC6H).
 
+## Example
+
+
