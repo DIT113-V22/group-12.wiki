@@ -8,3 +8,7 @@ This milestone implements the use of Github action continuous integration which 
  
 ## Non-Functional requirements:
 1. The continuous integration should accurately find compiling errors in the code 100% of the time.
+
+## Example scenario
+
+One of the team members is pushing their code changes on local development branch onto the original remote branch, and creates a pull request. When the pull request has been added, Arduino and Android CI workflows start running tests on the code. If an error is identified in the code, then the test will fail, and it will show which line in the code throws the error. 
