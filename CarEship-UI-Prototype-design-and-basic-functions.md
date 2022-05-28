@@ -18,7 +18,7 @@ The initial design using Figma [ Check out the design samples](https://www.figma
 
 ###### UX/RE Site maps for the design [Check out the screens' site map](https://app.diagrams.net/#G1Ckk6Qaevi-_q1BSJIZDRg3i8ScgXSC6H).
 
-## Example
+## Example scenario
 A customer wants to buy medicine, and they need to buy it immediately, so when they open the application, they want to be able to navigate through the application quickly and find the medicine they want as soon as possible. At the same time, the UI design should include user-friendly for the staff side too, so they can deliver the products to the address they provide straight away.
 
 
