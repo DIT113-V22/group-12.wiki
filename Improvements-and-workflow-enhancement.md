@@ -10,3 +10,6 @@ This milestone is about making sure that there are no bugs causing the system to
 1. The system should work smoothly without crashing
 2. There should be very little or no bugs encountered in the system.
 
+##Example
+After finishing writing codes, team members think of improving the structure and removing redundant codes. Some comments should be deleted because they don't provide any good explanation about the implementation. There might be some unnecessary notations, unused imports that should be removed as well.For improving the structure of the code there might some decisions regarding splitting the classes into different packages, so in this case all the relevant classes be in the same package for enhancement of functionality.
+
