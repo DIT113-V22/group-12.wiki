@@ -11,4 +11,6 @@ This milestone is about connecting the emulator and application. When they are c
 1. The data that is being sent from the emulator to the app should be 100% accurate depiction of current surroundings of the smartcar.
 2. Receiving and sending information between the app and emulator shall not take longer than 4 seconds.
 
+## Example scenario
 
+The staff member picks a customer order and goes to the joystick screen. The staff member receives a successful MQTT connection message in the app, and is able to see what is in front of the smart car through the camera window. Then the staff member publishes messages to the MQTT broker through the joystick, such as throttle speed 80, 85, 90, angle 0,  and the broker publishes these messages to the car. The car starts driving straight forward. 
