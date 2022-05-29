@@ -1,5 +1,5 @@
 ## Class diagram
-
+![Class_Diagram](https://cdn.discordapp.com/attachments/955364339710320663/980483414283124777/Desktop.png)
 ## Use case diagram
 
 ## Component diagram
