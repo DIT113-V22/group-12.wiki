@@ -13,19 +13,20 @@ Using an android app, CarEship will be remotely controlled by a remote driver at
 </div></b>
 
 # Milestones
-### [UI Prototype design and basic functions](https://github.com/DIT113-V22/group-12/wiki/CarEship-UI-Prototype-design-and-basic-functions)
-### [Smartcar functionalities including obstacle avoidance](https://github.com/DIT113-V22/group-12/wiki/Smartcar-functionalities-including-obstacle-avoidance)
-### [Android App (Staff interface design)](https://github.com/DIT113-V22/group-12/wiki/Android-App-(Staff-interface-design))
-### [Android App (customer interface design)](https://github.com/DIT113-V22/group-12/wiki/Android-App-(customer-interface-design))
-### [Linking of Database and Android App](https://github.com/DIT113-V22/group-12/wiki/Linking-of-Database-and-Android-App)
-### [Linking of emulator and Android App](https://github.com/DIT113-V22/group-12/wiki/Linking-of-emulator-and-Android-App)
-### [SMCE emulator environment modding (modification).](https://github.com/DIT113-V22/group-12/wiki/SMCE-emulator-environment-modding-(modification).)
-### [Continuous Integration](https://github.com/DIT113-V22/group-12/wiki/Continuous-integration)
-### [Improvements and workflow enhancement](https://github.com/DIT113-V22/group-12/wiki/Improvements-and-workflow-enhancement)
-### [CarEShip App Unit testing](https://github.com/DIT113-V22/group-12/wiki/CarEShip-App-Unit-testing)
-### [Documentation](https://github.com/DIT113-V22/group-12/wiki/Documentation)
-# Documentation
-* [User set up guideline](https://github.com/DIT113-V22/group-12/wiki/User-set-up-guideline)
-* [User manual](https://github.com/DIT113-V22/group-12/wiki/User-manual)
+* ### [UI Prototype design and basic functions](https://github.com/DIT113-V22/group-12/wiki/CarEship-UI-Prototype-design-and-basic-functions)
+* ### [Smartcar functionalities including obstacle avoidance](https://github.com/DIT113-V22/group-12/wiki/Smartcar-functionalities-including-obstacle-avoidance)
+* ### [Android App (Staff interface design)](https://github.com/DIT113-V22/group-12/wiki/Android-App-(Staff-interface-design))
+* ### [Android App (customer interface design)](https://github.com/DIT113-V22/group-12/wiki/Android-App-(customer-interface-design))
+* ### [Linking of Database and Android App](https://github.com/DIT113-V22/group-12/wiki/Linking-of-Database-and-Android-App)
+* ### [Linking of emulator and Android App](https://github.com/DIT113-V22/group-12/wiki/Linking-of-emulator-and-Android-App)
+* ### [SMCE emulator environment modding (modification).](https://github.com/DIT113-V22/group-12/wiki/SMCE-emulator-environment-modding-(modification).)
+* ### [Continuous Integration](https://github.com/DIT113-V22/group-12/wiki/Continuous-integration)
+* ### [Improvements and workflow enhancement](https://github.com/DIT113-V22/group-12/wiki/Improvements-and-workflow-enhancement)
+* ### [CarEShip App Unit testing](https://github.com/DIT113-V22/group-12/wiki/CarEShip-App-Unit-testing)
+* ### [Documentation](https://github.com/DIT113-V22/group-12/wiki/Documentation)
+# Relevant documentation
+* ### [User set up guideline](https://github.com/DIT113-V22/group-12/wiki/User-set-up-guideline)
+* ### [User manual](https://github.com/DIT113-V22/group-12/wiki/User-manual)
+* ### [Sprints retrospectives](https://github.com/DIT113-V22/group-12/wiki/Sprints-retrospectives)
 # App icon
 ![App-icon](https://user-images.githubusercontent.com/75786866/169599620-d4838421-fc1c-418e-b621-71ce121777e4.png)
