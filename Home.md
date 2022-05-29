@@ -7,7 +7,6 @@ CarEship is a remotely controlled smart car that is able to deliver wanted items
 Using an android app, CarEship will be remotely controlled by a remote driver at the comfort of their home or from the pharmacy where the products are picked to the delivery destination.
 
 ### To read more details about our project, please visit our [README](https://github.com/DIT113-V22/group-12/blob/master/README.md) file
-### To read more about the building process of our app, please visit our [Retrospectives](https://github.com/DIT113-V22/group-12/wiki/Documentation#retrospectives)
 
 
 </div></b>
@@ -30,7 +29,7 @@ Using an android app, CarEship will be remotely controlled by a remote driver at
 * ### [Sprints retrospectives](https://github.com/DIT113-V22/group-12/wiki/Sprints-retrospectives)
 
 # Final Demo
-- 
+[Final Demo](https://www.youtube.com/watch?v=0R-HbglTFlE)
 
 # App icon
 <img src="https://user-images.githubusercontent.com/75786866/169599620-d4838421-fc1c-418e-b621-71ce121777e4.png" width=300px height=300px>
