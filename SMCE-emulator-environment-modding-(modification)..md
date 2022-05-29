@@ -10,3 +10,7 @@ This Milestone involves the creation of a simulated world in the SMCE emulator w
 ## Non- functional requirements
 1. The car should be compatible with the mod map. 
 2. The mod map should be easy for the staff member to navigate around it. 
+
+## Example scenario
+The user wants to simulate a delivery. The user opens the SMCE emulator and chooses the CarEship mod as world environment.
+The user drives the car in the emulator and simulates delivering an order. The user then drives to the CarEship center to finalize simulation or to repeat delivery simulation.
