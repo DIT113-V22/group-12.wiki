@@ -18,7 +18,7 @@ Overview of the CarEship map
 ## Non- functional requirements
 1. The car shall be compatible with the mod map and scale taken into consideration.
 2. The textures and lighting shall strive to be realistic in color/appearance.
-3. The size of map shall be considered to make simuations seem realistic yet not to long timewise.
+3. The size of map shall be considered to make simuations seem realistic yet not too time consuming to carry out.
 4. The mod map shall be easy for the user to navigate.
 
 ## Example scenario
