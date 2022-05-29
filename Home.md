@@ -23,11 +23,12 @@ Using an android app, CarEship will be remotely controlled by a remote driver at
 * ### [Improvements and workflow enhancement](https://github.com/DIT113-V22/group-12/wiki/Improvements-and-workflow-enhancement)
 * ### [CarEShip App Unit testing](https://github.com/DIT113-V22/group-12/wiki/CarEShip-App-Unit-testing)
 * ### [Documentation](https://github.com/DIT113-V22/group-12/wiki/Documentation)
+
 # Relevant documentation
 * ### [User set up guideline](https://github.com/DIT113-V22/group-12/wiki/User-set-up-guideline)
 * ### [User manual](https://github.com/DIT113-V22/group-12/wiki/User-manual)
 * ### [Sprints retrospectives](https://github.com/DIT113-V22/group-12/wiki/Sprints-retrospectives)
-
+* ### [Software architecture](https://github.com/DIT113-V22/group-12/wiki/Software-architecture)
 # Final demo
 * ### [Final Demo](https://www.youtube.com/watch?v=0R-HbglTFlE)
 
