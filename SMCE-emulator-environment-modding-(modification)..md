@@ -12,12 +12,12 @@ Overview of the CarEship map
 1. The mod must have roads.
 2. The mod must have buildings.
 3. The car shall be able to be driven in the environment on the roads.
-4. The mod must be compatible with the SMCE-Godot emulator
+5. The mod must be compatible with the SMCE-Godot emulator
 
 
 ## Non- functional requirements
-1. The car should be compatible with the mod map. 
-2. The mod map should be easy for the staff member to navigate around it. 
+1. The car shall be compatible with the mod map. 
+2. The mod map shall be easy for the user to navigate around.
 
 ## Example scenario
 The user wants to simulate a delivery. The user opens the SMCE emulator and chooses the CarEship mod as world environment.
