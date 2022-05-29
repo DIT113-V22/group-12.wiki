@@ -21,7 +21,7 @@ Using an android app, CarEship will be remotely controlled by a remote driver at
 * ### [SMCE emulator environment modding (modification).](https://github.com/DIT113-V22/group-12/wiki/SMCE-emulator-environment-modding-(modification).)
 * ### [Continuous Integration](https://github.com/DIT113-V22/group-12/wiki/Continuous-integration)
 * ### [Improvements and workflow enhancement](https://github.com/DIT113-V22/group-12/wiki/Improvements-and-workflow-enhancement)
-* ### [CarEShip App Unit testing](https://github.com/DIT113-V22/group-12/wiki/CarEShip-App-Unit-testing)
+* ### [CarEShip App Instrumented UI testing](https://github.com/DIT113-V22/group-12/wiki/CarEShip-App-Instrumented-UI-testing)
 * ### [Documentation](https://github.com/DIT113-V22/group-12/wiki/Documentation)
 
 # Relevant documentation
