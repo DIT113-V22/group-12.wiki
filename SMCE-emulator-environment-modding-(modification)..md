@@ -13,4 +13,4 @@ This Milestone involves the creation of a simulated world in the SMCE emulator w
 
 ## Example scenario
 The user wants to simulate a delivery. The user opens the SMCE emulator and chooses the CarEship mod as world environment.
-The user drives the car in the emulator and simulates delivering an order. The user then drives to the CarEship center to finalize simulation or to repeat delivery simulation.
+The user drives the car in the emulator and simulates delivering an order. The user then drives to the CarEship center to finalize the simulation or to repeat simulation with another delivery.
