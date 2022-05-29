@@ -4,5 +4,6 @@
 
 ## Component diagram
 
-![ComponentDiagram drawio(1)](https://user-images.githubusercontent.com/77355470/170882405-bc514cf4-5e82-4107-8f2d-ee3c0ba92891.png)
+![ComponentDiagram drawio(2)](https://user-images.githubusercontent.com/77355470/170882700-de4da87d-8b3a-4e22-bffb-5235d7c5d0eb.png)
+
 
