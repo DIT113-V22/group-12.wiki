@@ -1,5 +1,5 @@
 ## Description
-This Milestone involves the creation of a simulated world for the SMCE emulator where we can demonstrate the delivery of goods using the CarEship system. The mod is a representation of a small town, where the delivery will occur. There are roads, apartment buildings and houses. As well as the CarEship center/headquarters where orders are prepared for delivery. 
+This Milestone involves the creation of a simulated world for the SMCE emulator where we can demonstrate the delivery of goods using the CarEship system. The mod is a representation of a small town, where the delivery will occur. The CarEship world has roads, apartment buildings and houses. As well as the CarEship center/headquarters where orders are prepared for delivery. 
 
 The mod was developed using the Godot Editor and  is compatible with the SMCE emulator.
  
