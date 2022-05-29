@@ -1,6 +1,10 @@
 **Overview**
 * [Home](https://github.com/DIT113-V22/group-12/wiki)
 
+**Get starter**
+* [User set up guideline](https://github.com/DIT113-V22/group-12/wiki/User-set-up-guideline)
+* [User manual](https://github.com/DIT113-V22/group-12/wiki/User-manual)
+
 **Milestones**
 
 * [UI Prototype design and basic functions](https://github.com/DIT113-V22/group-12/wiki/CarEship-UI-Prototype-design-and-basic-functions)
@@ -16,7 +20,4 @@
 * [CarEShip App Unit testing](https://github.com/DIT113-V22/group-12/wiki/CarEShip-App-Unit-testing)
 
 **Documents**
-
-* [User set up guideline](https://github.com/DIT113-V22/group-12/wiki/User-set-up-guideline)
-* [User manual](https://github.com/DIT113-V22/group-12/wiki/User-manual)
 * [Sprints retrospectives](https://github.com/DIT113-V22/group-12/wiki/Sprints-retrospectives)
