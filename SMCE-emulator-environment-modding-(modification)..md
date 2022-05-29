@@ -22,6 +22,7 @@ Overview of the CarEship map
 3. The size of map shall be considered to make simuations seem realistic yet not too time consuming to carry out.
 4. To increase realism the streets shall be connected in such a way that there are multiple ways to reach a location.
 5. The mod map shall be easy for the user to navigate and carry out simulations in.
+6. The mod must have multiple buildings that can pose as recipients in delivery simulations.
 
 ## Example scenario
 The user wants to simulate a delivery. The user opens the SMCE emulator and chooses the CarEship mod as world environment.
