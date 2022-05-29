@@ -17,7 +17,7 @@
 * [Continuous Integration](https://github.com/DIT113-V22/group-12/wiki/Continuous-integration)
 * [Improvements and workflow enhancement](https://github.com/DIT113-V22/group-12/wiki/Improvements-and-workflow-enhancement)
 * [SMCE emulator environment modding (modification).](https://github.com/DIT113-V22/group-12/wiki/SMCE-emulator-environment-modding-(modification).)
-* [CarEShip App Unit testing](https://github.com/DIT113-V22/group-12/wiki/CarEShip-App-Unit-testing)
+* [CarEShip App Instrumented UI testing](https://github.com/DIT113-V22/group-12/wiki/CarEShip-App-Instrumented-UI-testing)
 
 **Documents**
 * [Sprints retrospectives](https://github.com/DIT113-V22/group-12/wiki/Sprints-retrospectives)
