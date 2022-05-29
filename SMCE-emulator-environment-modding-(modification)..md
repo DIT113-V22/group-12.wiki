@@ -5,7 +5,7 @@ For the CarEship world the goal was to create an environment that fulfils all re
 
 The roads are connected in such a way that there are multiple ways for the car to reach a destination, which lets the user travel both shorter and longer distances and makes it possible for the path to be different in each delivery simulation. The map also has a CarEship center/headquarter building where orders are prepared. The CarEship center can act both as a starting point and a final destination after a delivery has been made. 
 
-The roads has pavements that the car detects as obstacles which prevents the car from going off road. 
+The roads has pavements that the car detects as obstacles and therefore prevents the car from going off road. 
 
   <br/>
 
