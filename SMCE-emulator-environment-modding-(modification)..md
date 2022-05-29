@@ -1,7 +1,7 @@
 ## Description
 This Milestone involves the creation of a simulated world for the SMCE emulator where we can demonstrate the delivery of goods using the CarEship system. The mod is a representation of a small town, where the delivery will occur. 
 
-For the CarEship world the goal was to create an environment that fulfils all requirements and make delivery simulations feel realistic for the user of the system. When making a delivery from point A to point B - the user will drive through an environment that resembles the real world. The map consists of several buildings and houses, which deliveries can be made to and that also makes it possible to have different destinations when simulating a delivery.
+For the CarEship world the goal was to create an environment that fulfils all requirements and make delivery simulations feel realistic for the user of the system. When making a delivery from point A to point B - the user will drive in an environment that resembles the real world. The map consists of several buildings and houses, which deliveries can be made to and that also makes it possible to have different destinations when simulating a delivery.
 
 The roads are connected in such a way that there are multiple ways for the car to reach a destination, which lets the user travel both shorter and longer distances and makes the path different in each delivery simulation. The map also has a CarEship center/headquarter building where orders are prepared. The CarEship center can act both as a starting point and a final destination after a delivery has been made. 
 
