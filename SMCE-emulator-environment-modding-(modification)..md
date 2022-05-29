@@ -12,6 +12,7 @@ Overview of the CarEship map
 1. The mod must have roads.
 2. The mod must have buildings.
 3. The car shall be able to be driven in the environment on the roads.
+4. The roads must have pavements that the car can recognise as obstacles to prevent the car from going off road.
 5. The mod must be compatible with the SMCE-Godot emulator
 
 
