@@ -1,8 +1,5 @@
 **Overview**
 * [Home](https://github.com/DIT113-V22/group-12/wiki)
-* [User set up guideline](https://github.com/DIT113-V22/group-12/wiki/User-set-up-guideline)
-* [User manual](https://github.com/DIT113-V22/group-12/wiki/User-manual)
-* [Sprints retrospectives](https://github.com/DIT113-V22/group-12/wiki/Sprints-retrospectives)
 
 **Milestones**
 
@@ -17,3 +14,9 @@
 * [Improvements and workflow enhancement](https://github.com/DIT113-V22/group-12/wiki/Improvements-and-workflow-enhancement)
 * [SMCE emulator environment modding (modification).](https://github.com/DIT113-V22/group-12/wiki/SMCE-emulator-environment-modding-(modification).)
 * [CarEShip App Unit testing](https://github.com/DIT113-V22/group-12/wiki/CarEShip-App-Unit-testing)
+
+**Documents**
+
+* [User set up guideline](https://github.com/DIT113-V22/group-12/wiki/User-set-up-guideline)
+* [User manual](https://github.com/DIT113-V22/group-12/wiki/User-manual)
+* [Sprints retrospectives](https://github.com/DIT113-V22/group-12/wiki/Sprints-retrospectives)
