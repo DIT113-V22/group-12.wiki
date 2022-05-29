@@ -3,5 +3,6 @@
 ## Use case diagram
 
 ## Component diagram
-![ComponentDiagram drawio](https://user-images.githubusercontent.com/77355470/170882090-3b877d4e-9b9f-4b38-bbc0-225c784c09db.png)
+
+![ComponentDiagram drawio(1)](https://user-images.githubusercontent.com/77355470/170882405-bc514cf4-5e82-4107-8f2d-ee3c0ba92891.png)
 
