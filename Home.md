@@ -28,8 +28,8 @@ Using an android app, CarEship will be remotely controlled by a remote driver at
 * ### [User manual](https://github.com/DIT113-V22/group-12/wiki/User-manual)
 * ### [Sprints retrospectives](https://github.com/DIT113-V22/group-12/wiki/Sprints-retrospectives)
 
-# Final Demo
-- [Final Demo](https://www.youtube.com/watch?v=0R-HbglTFlE)
+# Final demo
+* ### [Final Demo](https://www.youtube.com/watch?v=0R-HbglTFlE)
 
 # App icon
 <img src="https://user-images.githubusercontent.com/75786866/169599620-d4838421-fc1c-418e-b621-71ce121777e4.png" width=300px height=300px>
