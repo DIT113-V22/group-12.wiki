@@ -18,4 +18,4 @@ Test and verify that;
 
 
 ## Example scenario
-A staff member complains to the developer that the login screen crashes whenever trying to login and furthermore making issues in delivering the order to the customer. So the developer checks the unit tests regarding the login screens, and figures out that the unit test fails in a certain part, which gives the developers a better idea of what is wrong and how to fix it without making any further issues in the app and saving a lot of time for both developers and staff. 
+A staff member complains to the developer that the login screen crashes whenever trying to login and furthermore making issues in delivering the order to the customer. So the developer checks the tests regarding the login screens, and figures out that the test fails in a certain part, which gives the developers a better idea of what is wrong and how to fix it without making any further issues in the app and saving a lot of time for both developers and staff. 
