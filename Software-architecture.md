@@ -7,6 +7,8 @@
 
 ## Component diagram
 
-![ComponentDiagram drawio(2)](https://user-images.githubusercontent.com/77355470/170882700-de4da87d-8b3a-4e22-bffb-5235d7c5d0eb.png)
+![ComponentDiagram drawio(4)](https://user-images.githubusercontent.com/77355470/170889149-02a93c53-c70b-4d30-85bd-46c3ab5074b9.png)
+
+
 
 
