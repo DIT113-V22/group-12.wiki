@@ -19,7 +19,7 @@ Overview of the CarEship map
 1. The car shall be compatible with the mod map and scale taken into consideration.
 2. The textures and lighting shall strive to be realistic in color/appearance.
 3. The size of map shall be considered to make simuations seem realistic yet not too time consuming to carry out.
-4. To increase realism the streets shall be connected in such a way that there are multiple ways to reach different location.
+4. To increase realism the streets shall be connected in such a way that there are multiple ways to reach different locations.
 5. The mod map shall be easy for the user to navigate.
 
 ## Example scenario
